@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<a href="https://animated-portfolio-jiqgbsn8h-priyanshi-s-projects8.vercel.app/">
+<a href="https://animated-portfolio-roan.vercel.app/">
 <img src="https://img.shields.io/badge/PORTFOLIO-VISIT-555555?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="linkedin.com/in/priyanshi-saxena-964380324">
@@ -162,7 +162,7 @@ A simple and responsive GST calculation application.
 
 <div align="left">
 
-<a href="https://animated-portfolio-jiqgbsn8h-priyanshi-s-projects8.vercel.app/">
+<a href="https://animated-portfolio-roan.vercel.app/">
 <img src="https://img.shields.io/badge/PORTFOLIO-VISIT-555555?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="linkedin.com/in/priyanshi-saxena-964380324">
