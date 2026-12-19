@@ -144,17 +144,11 @@ An interactive browser-based card game.
 
 🔗 [Live Demo](https://bluffuno.vercel.app/)
 
-### 6. Lizzy
+### 6. Study Planner
 
-A web application built with modern frontend technologies.
+A smart and interactive study planning application to organize tasks, manage study schedules, and track academic progress.
 
-🔗 [Live Demo](https://lizzyy-two.vercel.app/)
-
-### 7. GST Calculator
-
-A simple and responsive GST calculation application.
-
-🔗 [Live Demo](https://gst-calculator-three-zeta.vercel.app/)
+🔗 [Live Demo](https://study-planner-omega-five.vercel.app/)
 
 ---
 
